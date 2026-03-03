@@ -1,3 +1,6 @@
 cloud computing 
 a game changer for business success
 free and open source
+on branch master 
+whenever you commit
+it is for only one project
